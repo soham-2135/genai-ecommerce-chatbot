@@ -1,21 +1,28 @@
 import streamlit as st
-from faq import ingest_faq_data, faq_chain
-from sql import sql_chain
-from pathlib import Path
-from router import router
+# from faq import ingest_faq_data, faq_chain
+# from sql import sql_chain
+# from pathlib import Path
+# from router import router
+import requests
 
-faqs_path = Path(__file__).parent / "resources/faq_data.csv"
-ingest_faq_data(faqs_path)
 
+
+# faqs_path = Path(__file__).parent / "resources/faq_data.csv"
+# ingest_faq_data(faqs_path)
+
+
+API_URL = "http://backend:8000/ask"
 
 def ask(query):
-    route = router(query).name
-    if route == 'faq':
-        return faq_chain(query)
-    elif route == 'sql':
-        return sql_chain(query)
-    else:
-        return f"Route {route} not implemented yet"
+    try:
+        response = requests.post(API_URL, json={"query": query})
+        if response.status_code == 200:
+            data = response.json()
+            return data.get("answer", "No response from API")
+        else:
+            return f"API Error: {response.status_code}"
+    except Exception as e:
+        return f"Error: {str(e)}"
 
 st.title("E-commerce Bot")
 

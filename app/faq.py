@@ -5,7 +5,7 @@ from chromadb.utils import embedding_functions
 from groq import Groq
 from dotenv import load_dotenv
 import os
-
+from chromadb.config import Settings
 
 
 faq_path = Path(__file__).parent / "resources/faq_data.csv"
@@ -30,6 +30,7 @@ def ingest_faq_data(path):
             name=collection_name_faq,
             embedding_function=ef
         )
+        print("COUNT:", collection.count())
 
         df = pd.read_csv(path)
 
@@ -49,7 +50,7 @@ def ingest_faq_data(path):
 
 
 def get_relevant_qa(query):
-    collection = chroma_client.get_or_create_collection(name=collection_name_faq)
+    collection = chroma_client.get_or_create_collection(name=collection_name_faq,embedding_function=ef)
 
     result = collection.query(
         query_texts=[query],
@@ -60,6 +61,8 @@ def get_relevant_qa(query):
 
 def faq_chain(query):
     result = get_relevant_qa(query)
+    print("RESULT:", result)
+    print("METADATA:", result['metadatas'])
     context = ''.join([r.get('answer') for r in result['metadatas'][0]])
     answer = generate_answer(query,context)
     return answer

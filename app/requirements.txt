@@ -1,6 +1,10 @@
+fastapi
+uvicorn
+requests
 pandas
 chromadb
 sentence-transformers
 groq
 semantic-router
 streamlit
+python-dotenv
