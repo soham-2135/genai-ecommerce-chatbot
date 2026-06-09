@@ -10,8 +10,9 @@ import requests
 # faqs_path = Path(__file__).parent / "resources/faq_data.csv"
 # ingest_faq_data(faqs_path)
 
+import os
 
-API_URL = "http://backend:8000/ask"
+API_URL = os.getenv("API_URL")
 
 def ask(query):
     try:
