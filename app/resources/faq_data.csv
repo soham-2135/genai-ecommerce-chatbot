@@ -1,11 +1,101 @@
 question,answer
-What is the return policy of the products?,You can return products within 30 days of delivery.
-Do I get discount with the HDFC credit card?,"Yes, HDFC credit card users get a 10% discount on select items."
-How can I track my order?,You can track your order using the tracking link sent to your email.
-What payment methods are accepted?,"We accept credit/debit cards, net banking, UPI, and cash on delivery."
-How long does it take to process a refund?,Refunds are processed within 5-7 business days after the return is received.
-Are there any ongoing sales or promotions?,"Yes, check our 'Deals' section for ongoing sales and discounts."
-Can I cancel or modify my order after placing it?,You can cancel or modify your order within 1 hour of placing it.
-Do you offer international shipping?,"Yes, we offer international shipping to select countries."
-What should I do if I receive a damaged product?,Contact our support team within 48 hours for a replacement or refund.
-How do I use a promo code during checkout?,Enter your promo code in the designated field during checkout.
+What is the return policy of the products?,You can return most products within 30 days of delivery for a full refund or exchange.
+How can I track my order?,You can track your order using the tracking link sent to your registered email or via the Orders section in your account.
+What payment methods are accepted?,"We accept UPI, credit/debit cards, net banking, wallets, EMI, and cash on delivery on eligible orders."
+How long does it take to process a refund?,Refunds are processed within 5–7 business days after we receive and verify the returned product.
+Can I cancel my order after placing it?,Orders can be cancelled within 24 hours of placing them if they have not yet been shipped.
+Do you offer cash on delivery?,Yes we offer cash on delivery on eligible orders and pin codes across India.
+How do I use a promo code during checkout?,Enter your promo code in the coupon field on the checkout page and click Apply before completing payment.
+What should I do if I receive a damaged product?,Please contact our support team within 48 hours of delivery with photos of the damage for a replacement or refund.
+How do I change my delivery address after placing an order?,"If your order has not been shipped yet, you can update the delivery address from the Orders section in your account."
+Can I return a product if I have opened the packaging?,Most products can be returned even if opened as long as they are unused and in original condition with all accessories included.
+How do I track a return I have raised?,"You can track your return status from the Returns section in your account, where updates are shown in real time."
+What is the estimated delivery time for standard shipping?,Standard delivery typically takes 3–7 business days depending on your location and the seller.
+Do you offer express or same-day delivery?,"Yes, express delivery is available in select cities. Delivery by the next day or same day is shown on the product page when available."
+My order shows delivered but I have not received it.,Please check with neighbours or your building reception first. If still not found contact support within 48 hours and we will investigate.
+How do I place an order on the platform?,"Browse for the product, add it to your cart, choose your delivery address and payment method, and confirm your order."
+Can I order a product that is currently out of stock?,You can click Notify Me on out-of-stock products to receive an alert when they become available again.
+How do I check if a product is available in my pin code?,Enter your pin code on the product page to check availability and estimated delivery date.
+What is the maximum number of items I can add to a single order?,There is no fixed limit on items per order but some products have a maximum quantity limit per transaction shown on the product page.
+Do you price match with other platforms?,We do not offer a price match guarantee but our prices are regularly updated to stay competitive.
+How do I apply a bank offer or cashback at checkout?,Bank offers are applied automatically when you select the eligible card at checkout. Cashback is credited within 7–10 business days after delivery.
+What happens if my payment fails but money is deducted?,Failed payment amounts are automatically refunded to your original payment method within 3–5 business days. Contact support if not received.
+Can I pay using two different payment methods for one order?,Currently only one payment method can be used per order. However store credits and coupons can be combined with a payment method.
+Is it safe to save my card details on the platform?,Yes your card details are stored securely using tokenisation and comply with PCI-DSS security standards.
+How do I get a GST invoice for my purchase?,You can download your GST invoice from the Orders section in your account after delivery is confirmed.
+How do I return multiple products from the same order?,You can initiate separate returns for each product from the Orders section. Each item can be returned independently.
+What is the refund method for cash on delivery orders?,Refunds for COD orders are processed as bank transfer to your registered bank account or as store credit.
+I entered the wrong UPI ID during payment. What do I do?,If the payment failed due to a wrong UPI ID no amount is deducted. If deducted it will be refunded automatically within 3–5 business days.
+How do I check the status of my refund?,You can track your refund status in the Returns and Refunds section of your account or check your bank statement.
+Can I exchange a product instead of returning it?,"Yes, exchanges are available for eligible products such as apparel and footwear. Select Exchange instead of Return when raising a request."
+Are there any products that cannot be returned?,"Yes, certain categories such as inner wear, personal care products, digital content, and customised items are non-returnable."
+What should I do if I receive the wrong product?,Contact support within 48 hours with a photo of the wrong item. We will arrange a pickup and redeliver the correct product.
+How do I apply for a no-cost EMI?,Select a no-cost EMI plan at checkout if your card is eligible. The EMI option will appear automatically during payment.
+Does the platform charge any convenience fee?,A convenience fee may apply for certain payment methods such as credit cards on low-value orders. This is shown before you confirm payment.
+How do I know if a discount code is valid?,Enter the code at checkout and the system will confirm whether it is valid and show the discount applied.
+Can I use multiple coupons on a single order?,Only one coupon can be applied per order. Choose the code that gives you the best discount.
+What are flash sale timings and how do I participate?,Flash sales run for a limited time and are announced on the homepage and via notifications. Add items to your cart early as stock is limited.
+How do I get notified about upcoming sales?,"Enable notifications in the app and subscribe to our newsletter to receive alerts for upcoming sales, new arrivals, and exclusive offers."
+Is there a loyalty or rewards programme?,"Yes, every purchase earns you reward points that can be redeemed for discounts on future orders. Check the Rewards section in your account."
+How do I redeem my reward points?,Your available reward points are shown at checkout and can be applied as a discount before payment.
+Can reward points expire?,Yes reward points expire after 12 months from the date they were earned if not redeemed.
+How do I create an account?,Click Sign Up on the homepage and enter your mobile number or email address to register.
+How do I reset my password?,Click Forgot Password on the login page and follow the steps sent to your registered email or mobile number.
+Can I change my registered mobile number?,"Yes, go to Account Settings and update your mobile number. A verification OTP will be sent to confirm the change."
+How do I delete my account?,To delete your account go to Account Settings and select Delete Account. Note that pending orders and refunds must be resolved first.
+How do I update my delivery address?,Go to Account Settings then Saved Addresses to add edit or delete delivery addresses.
+Can two people share one account?,We recommend one account per user for security and a personalised experience. Sharing accounts may result in order or payment issues.
+How do I view my order history?,Your complete order history is available in the Orders section of your account.
+Can I add a product to my wishlist?,"Yes, click the heart icon on any product page to save it to your wishlist for later."
+How do I contact customer support?,"You can reach us via live chat, email at support@example.com, or call our helpline at 1800-XXX-XXXX available Monday to Saturday 9 AM to 8 PM."
+What are your customer support hours?,Our support team is available Monday to Saturday from 9 AM to 8 PM IST. Chatbot support is available 24 hours.
+How long does it take to get a response from support?,Live chat responses are immediate during working hours. Email queries are typically resolved within 24 hours.
+Can I raise a complaint about a seller?,Yes you can report a seller from the order details page. Our team will investigate and respond within 48 hours.
+How do I know if a seller is verified?,All sellers on our platform are verified and their seller rating is displayed on the product page.
+What is the difference between seller fulfilled and platform fulfilled orders?,Platform fulfilled orders are shipped from our own warehouses and typically have faster delivery and easier returns. Seller fulfilled orders are dispatched by the seller directly.
+How do I check product authenticity?,"We only allow authorised sellers and brands on our platform. Look for the Verified Seller badge. If you suspect a fake product, contact support immediately."
+Are product ratings and reviews genuine?,Yes all reviews are from verified buyers only. Fake or incentivised reviews violate our policy and are removed.
+How do I write a product review?,Go to the product page or your Orders section and click Write a Review after your purchase is delivered.
+Can I upload photos in my review?,Yes you can upload up to 5 photos with your product review.
+What is the product size guide?,A detailed size guide is available on each product page under the Size Chart tab. Measurements are in centimetres and inches.
+How do I know which size to choose for clothing?,Refer to the size chart on the product page. If you are between sizes we recommend sizing up for comfort.
+Can I find out if a shoe fits true to size?,Product pages for footwear include fit feedback from verified buyers such as Runs Small Fits True or Runs Large.
+Are the product colours accurate in images?,We display products as accurately as possible but slight colour variations may occur due to screen settings and lighting.
+How do I find products by a specific brand?,Use the brand filter on the search results page or search directly using the brand name.
+Can I search products by price range?,"Yes, use the price filter on the search results page to set a minimum and maximum price range."
+Do you sell genuine branded products?,"Yes, all products are sourced from authorised distributors and brands. Counterfeit products violate our policy."
+What is a seller rating and how is it calculated?,Seller ratings are calculated from delivery speed customer feedback and return rates. Higher-rated sellers are more reliable.
+How do I check if an electronic product has warranty?,Warranty details are mentioned on the product page under Product Details or Warranty Information.
+What is the warranty period for electronics?,Most electronics carry a 6-month to 2-year manufacturer warranty depending on the product and brand.
+How do I claim a warranty for a defective product?,Contact the brand's service centre with your invoice or raise a request through our support team with proof of purchase.
+Is the warranty valid across India?,Most manufacturer warranties are valid pan-India at authorised service centres. Check the product page for details.
+What is the difference between manufacturer warranty and seller warranty?,Manufacturer warranty is provided by the brand while seller warranty is offered by the seller. Manufacturer warranty is generally more reliable.
+What happens if my electronic product stops working within 7 days of delivery?,If your product is defective within 7 days of delivery you are eligible for a replacement or full refund under our Dead on Arrival policy.
+Can I get a product repaired instead of replaced under warranty?,Yes most brands offer repair services at their authorised service centres as part of the warranty terms.
+Does the warranty cover physical damage?,Standard manufacturer warranties do not cover physical damage or damage caused by misuse. Only manufacturing defects are covered.
+How do I find the nearest authorised service centre?,Visit the brand's official website or contact our support team and we will help you locate the nearest service centre.
+Do you offer extended warranty plans?,Yes extended warranty plans are available for select electronics and can be purchased at checkout.
+How do I wash and care for the clothes I bought?,Care instructions are printed on the garment label and also listed on the product page under Product Details.
+What is the return policy for clothing and footwear?,Clothing and footwear can be returned within 30 days if unused unwashed and with original tags attached.
+Do you offer alteration or tailoring services?,We do not currently offer in-house alteration services. We recommend visiting a local tailor for adjustments.
+Are fashion products on the platform season-specific?,We carry both seasonal and year-round fashion. New collections are added regularly and marked with New Arrival tags.
+Can I filter clothing by fit type such as slim fit or regular fit?,Yes use the Fit filter on the search results page to narrow down by fit type.
+What does the fabric content percentage mean on clothing pages?,It indicates the proportion of each fibre used in the garment. For example 60% Cotton 40% Polyester.
+How do I find out if a product runs large or small?,Verified buyer reviews often mention fit. Look for the Fit Feedback summary near the size selector on the product page.
+Do you sell plus-size clothing?,"Yes, we have a dedicated Plus Size section with a wide range of options across multiple brands."
+Is there a size exchange policy if the size I ordered does not fit?,Yes you can raise a size exchange request within 30 days of delivery for eligible clothing and footwear items.
+What should I check before buying a smartwatch?,Check compatibility with your smartphone OS battery life health tracking features display type and strap size before purchasing.
+Are the earphones on your platform compatible with all phones?,Most earphones with a 3.5mm jack or Bluetooth are universally compatible. USB-C or Lightning earphones require the matching port. Check the product page for compatibility details.
+Can I buy a phone case for a specific phone model?,Use the Compatible Device filter on the search page to find cases designed for your specific phone model.
+Do power banks come charged?,Power banks typically come partially charged. Fully charge before first use as recommended in the product manual.
+What is the battery capacity I should look for in a power bank?,10000 mAh is sufficient for 2 full phone charges. 20000 mAh or above is recommended for travel or multiple devices.
+How do I know if a cable supports fast charging?,Fast charging compatibility is mentioned in the product specifications. Look for USB Power Delivery or Qualcomm Quick Charge labels.
+Do smartwatches need a SIM card to work?,Most smartwatches connect via Bluetooth to your phone and do not need a SIM. Some models have built-in eSIM for calling features.
+Are the skincare products on the platform dermatologist tested?,Products labelled as dermatologist tested have been verified. Check the product description and certifications listed on the page.
+How do I know if a fragrance is original?,"We only source from authorised sellers. Look for sealed packaging, batch codes, and the Verified Seller badge."
+Can I return a fragrance or perfume if I do not like the scent?,Fragrances are non-returnable once opened due to hygiene reasons. Please read reviews and fragrance notes before purchasing.
+Do you sell cruelty-free beauty products?,Yes we have a dedicated Cruelty-Free filter on the Beauty category page to help you find certified products.
+How do I find products with natural or organic ingredients?,Use the Natural and Organic filter available in the Beauty and Personal Care category.
+What is your policy on selling expired products?,Selling expired products violates our policy. If you receive an expired product contact support immediately for a full refund.
+How do I know the manufacturing and expiry date of a product?,Manufacturing and expiry dates are printed on the packaging. They are also listed in the product description for food and beauty products where applicable.
+Can I buy in bulk or wholesale?,Bulk ordering is available for select products. Contact our Business Sales team for wholesale pricing and availability.

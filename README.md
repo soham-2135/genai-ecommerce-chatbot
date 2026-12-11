@@ -1,40 +1,31 @@
-# 💬 e-commerce chatbot (Gen AI RAG project using LLama3.3 and GROQ)
+# E-commerce Chatbot v2
 
-This is POC of an intelligent chatbot tailored for an e-commerce platform, enabling seamless user interactions by accurately identifying the intent behind user queries. It leverages real-time access to the platform's database, allowing it to provide precise and up-to-date responses.
+A React chat interface backed by FastAPI. The chatbot answers store-policy questions using FAQ retrieval and routes product searches, recommendations, and analytics requests to their respective services.
 
-Folder structure
-1. app: All the code for chatbot
-2. web-scraping: Code to scrap e-commerce website 
+[Live app](https://genai-ecommerce-chatbot-v2.vercel.app/)
 
-This chatbot currently supports two intents:
+## Run locally
 
-- **faq**: Triggered when users ask questions related to the platform's policies or general information. eg. Is online payment available?
-- **sql**: Activated when users request product listings or information based on real-time database queries. eg. Show me all nike shoes below Rs. 3000.
+From `app/`, copy `.env.example` to `.env` and set `GROQ_API_KEY` and `GROQ_MODEL`. Start FastAPI with Docker.
 
+```sh
+docker build -t ecommerce-chatbot-v2 .
+docker run --rm --env-file .env -p 8000:8000 -v ecommerce-v2-data:/data ecommerce-chatbot-v2
+```
 
-![product screenshot](app/resources/product-ss.png)
+From `app/frontend/`, copy `.env.example` to `.env` and start Vite.
 
+```sh
+npm ci
+npm run dev -- --host localhost --port 5173 --strictPort
+```
 
-## Architecture
-![architecture diagram of the e-commerce chatbot](app/resources/architecture-diagram.png)
+Open `http://localhost:5173`. The API health check is at `http://localhost:8000/health`.
 
+## Deployment
 
-### Set-up & Execution
+For a Git-based Vercel deployment, set the root directory to `app/frontend/` and `VITE_API_URL` to `/api`. The Vercel configuration forwards `/api/chat` to the Railway backend. If you deploy a new Railway service, update the rewrite destination in `app/frontend/vercel.json`.
 
-1. Run the following command to install all dependencies. 
+Use `app/` as the Railway build root. The API listens on port `8000` and uses a persistent volume at `/data`. Configure the Groq variables as service settings. The first start copies the sample database to the volume and indexes the FAQ data with MiniLM.
 
-    ```bash
-    pip install -r app/requirements.txt
-    ```
-
-1. Inside app folder, create a .env file with your GROQ credentials as follows:
-    ```text
-    GROQ_MODEL=<Add the model name, e.g. llama-3.3-70b-versatile>
-    GROQ_API_KEY=<Add your groq api key here>
-    ```
-
-1. Run the streamlit app by running the following command.
-
-    ```bash
-    streamlit run app/main.py
-    ```
+The sample database contains the product catalog and synthetic customer, order, and click data. Its conversation tables start empty.
